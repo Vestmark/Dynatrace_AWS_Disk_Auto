@@ -7,7 +7,7 @@ import boto3
 sfn = boto3.client("stepfunctions")
 
 STATE_MACHINE_ARN = os.environ["STATE_MACHINE_ARN"]
-DEFAULT_EXPAND_PERCENT = int(os.environ.get("EXPAND_PERCENT", "15"))
+DEFAULT_EXPAND_PERCENT = int(os.environ.get("EXPAND_PERCENT", "35"))
 
 
 def validate_api_payload(body):
