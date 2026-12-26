@@ -21,5 +21,5 @@ variable "state_machine_arn" {
 variable "expand_percent" {
   description = "Percentage by which an EBS volume is expanded."
   type        = number
-  default     = 15
+  default     = 35
 }
